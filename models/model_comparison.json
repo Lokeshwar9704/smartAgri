@@ -1,0 +1,18 @@
+{
+    "RandomForest": {
+        "Accuracy": 0.9931818181818182,
+        "Precision": 0.9932900432900432,
+        "Recall": 0.993181818181818,
+        "F1_Score": 0.9931803968389334,
+        "Mean_CV_Accuracy": 0.984659090909091,
+        "Best_Params": "{'max_depth': None, 'n_estimators': 100}"
+    },
+    "DecisionTree": {
+        "Accuracy": 0.9659090909090909,
+        "Precision": 0.9682120093216351,
+        "Recall": 0.9659090909090909,
+        "F1_Score": 0.96589507427995,
+        "Mean_CV_Accuracy": 0.9704545454545455,
+        "Best_Params": "{'max_depth': None}"
+    }
+}

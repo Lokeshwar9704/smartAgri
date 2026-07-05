@@ -1,0 +1,167 @@
+[
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-19T17:38:11.857810",
+    "_id": "6a357e8349298a20abe3d257"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-19T17:56:35.442069",
+    "_id": "6a3582d3a3528820153451a1"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-19T18:00:07.364888",
+    "_id": "6a3583a7578d52634953cf60"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-20T06:19:48.229164",
+    "_id": "6a363104d6ba41354f8b1b9a"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-20T06:26:29.050316",
+    "_id": "6a3632950fc06576b64d206e"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-20T07:16:26.485054",
+    "_id": "6a363e4a4e69ccb8e11bcadc"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-20T07:37:20.881066",
+    "_id": "6a364330b0b1e863419c7238"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-20T07:45:41.035904",
+    "_id": "6a3645257600326ffaaf61ff"
+  },
+  {
+    "city": "Bangalore",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-20T08:04:23.084385",
+    "_id": "6a3649877600326ffaaf6204"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-22T08:46:52.378729",
+    "_id": "6a38f67cd945b6d25965f50d"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-22T08:58:48.963147",
+    "_id": "6a38f9488419bf5b768b9c69"
+  },
+  {
+    "city": "Bangalore",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-22T08:58:55.218940",
+    "_id": "6a38f94f8419bf5b768b9c6a"
+  },
+  {
+    "city": "Delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-06-22T08:59:18.611989",
+    "_id": "6a38f9668419bf5b768b9c6b"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.48,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-07-03T07:43:49.023709",
+    "_id": "6a4768353e308b998d5836b4"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "temp": 28.5,
+    "humidity": 65.0,
+    "description": "scattered clouds",
+    "rain_probability": 85.0,
+    "timestamp": "2026-07-04T06:30:30.839925",
+    "_id": "6a48a88667e1a83a3d4dea87"
+  }
+]

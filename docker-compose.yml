@@ -1,0 +1,62 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: smartagri_mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+  redis:
+    image: redis:alpine
+    container_name: smartagri_redis
+    ports:
+      - "6379:6379"
+
+  mosquitto:
+    image: eclipse-mosquitto:latest
+    container_name: smartagri_mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
+
+  backend:
+    build: ./backend
+    container_name: smartagri_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - REDIS_HOST=redis
+      - MQTT_BROKER_HOST=mosquitto
+      - JWT_SECRET_KEY=7db5bc78c2e646fd1b22e1de2fbf24e9ad2ff7b5fa3efb27e85c2c4d62a74c10
+      - OLLAMA_HOST=http://host.docker.internal:11434
+    depends_on:
+      - mongodb
+      - redis
+      - mosquitto
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  frontend:
+    build: ./frontend
+    container_name: smartagri_frontend
+    depends_on:
+      - backend
+
+  nginx:
+    image: nginx:latest
+    container_name: smartagri_proxy
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - frontend
+      - backend
+
+volumes:
+  mongodb_data:

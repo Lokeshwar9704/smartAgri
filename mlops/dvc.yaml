@@ -1,0 +1,13 @@
+stages:
+  generate_dataset:
+    cmd: python backend/app/ml/train_model.py
+    deps:
+      - backend/app/ml/train_model.py
+    outs:
+      - datasets/crop_recommendation.csv
+  train_classifier:
+    cmd: python backend/app/ml/train_model.py
+    deps:
+      - datasets/crop_recommendation.csv
+    outs:
+      - models/best_model.joblib

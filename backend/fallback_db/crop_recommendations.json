@@ -1,0 +1,453 @@
+[
+  {
+    "user_id": "6a357e7f49298a20abe3d251",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Rice",
+        "confidence": 92.5,
+        "tips": "Requires stagnant water level and clayey loam soils."
+      },
+      {
+        "crop": "Maize",
+        "confidence": 84.2,
+        "tips": "Grows best in well-drained fertile silty soils."
+      },
+      {
+        "crop": "Jute",
+        "confidence": 76.8,
+        "tips": "Thrives in warm, humid alluvial farming environments."
+      },
+      {
+        "crop": "Cotton",
+        "confidence": 61.3,
+        "tips": "Requires black cotton soil, high sun, moderate rain."
+      },
+      {
+        "crop": "Coffee",
+        "confidence": 55.4,
+        "tips": "Requires shade canopy, acidic soil, hilly terrain."
+      }
+    ],
+    "created_at": "2026-06-19T17:38:08.408293",
+    "_id": "6a357e8049298a20abe3d253"
+  },
+  {
+    "user_id": "6a3582d0a35288201534519b",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Rice",
+        "confidence": 92.5,
+        "tips": "Requires stagnant water level and clayey loam soils."
+      },
+      {
+        "crop": "Maize",
+        "confidence": 84.2,
+        "tips": "Grows best in well-drained fertile silty soils."
+      },
+      {
+        "crop": "Jute",
+        "confidence": 76.8,
+        "tips": "Thrives in warm, humid alluvial farming environments."
+      },
+      {
+        "crop": "Cotton",
+        "confidence": 61.3,
+        "tips": "Requires black cotton soil, high sun, moderate rain."
+      },
+      {
+        "crop": "Coffee",
+        "confidence": 55.4,
+        "tips": "Requires shade canopy, acidic soil, hilly terrain."
+      }
+    ],
+    "created_at": "2026-06-19T17:56:32.503475",
+    "_id": "6a3582d0a35288201534519d"
+  },
+  {
+    "user_id": "6a3583a4578d52634953cf5a",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-06-19T18:00:04.619411",
+    "_id": "6a3583a4578d52634953cf5c"
+  },
+  {
+    "user_id": "6a35803a6765057d30afa3b0",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 50.0,
+      "potassium": 85.0,
+      "temperature": 25.0,
+      "humidity": 78.0,
+      "ph": 6.5,
+      "rainfall": 120.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 35.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 25.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 18.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Cotton",
+        "confidence": 9.0,
+        "tips": "Deep root system. Apply boron. High heat and sunlight requirement."
+      },
+      {
+        "crop": "Maize",
+        "confidence": 6.0,
+        "tips": "Ensure high aeration. Avoid waterlogging. Requires moderate nitrogen doses."
+      }
+    ],
+    "created_at": "2026-06-19T18:04:27.127312",
+    "_id": "6a3584ab092cc2685b4f1e8a"
+  },
+  {
+    "user_id": "6a3630fed6ba41354f8b1b94",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-06-20T06:19:44.098112",
+    "_id": "6a363100d6ba41354f8b1b96"
+  },
+  {
+    "user_id": "6a3632910fc06576b64d2068",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-06-20T06:26:26.076689",
+    "_id": "6a3632920fc06576b64d206a"
+  },
+  {
+    "user_id": "6a36425ce76d9ce70fff6df4",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-06-20T07:33:48.861194",
+    "_id": "6a36425ce76d9ce70fff6df6"
+  },
+  {
+    "user_id": "6a36432db0b1e863419c7232",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-06-20T07:37:17.798077",
+    "_id": "6a36432db0b1e863419c7234"
+  },
+  {
+    "user_id": "6a3645077600326ffaaf61fe",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 50.0,
+      "potassium": 85.0,
+      "temperature": 25.0,
+      "humidity": 78.0,
+      "ph": 6.5,
+      "rainfall": 120.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 35.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 25.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 18.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Cotton",
+        "confidence": 9.0,
+        "tips": "Deep root system. Apply boron. High heat and sunlight requirement."
+      },
+      {
+        "crop": "Maize",
+        "confidence": 6.0,
+        "tips": "Ensure high aeration. Avoid waterlogging. Requires moderate nitrogen doses."
+      }
+    ],
+    "created_at": "2026-06-20T07:46:23.127243",
+    "_id": "6a36454f7600326ffaaf6201"
+  },
+  {
+    "user_id": "6a38f679d945b6d25965f507",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-06-22T08:46:49.506150",
+    "_id": "6a38f679d945b6d25965f509"
+  },
+  {
+    "user_id": "6a4768313e308b998d5836ae",
+    "inputs": {
+      "nitrogen": 75.0,
+      "phosphorus": 45.0,
+      "potassium": 80.0,
+      "temperature": 24.5,
+      "humidity": 80.0,
+      "ph": 6.8,
+      "rainfall": 150.0
+    },
+    "recommendations": [
+      {
+        "crop": "Jute",
+        "confidence": 78.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      },
+      {
+        "crop": "Chickpeas",
+        "confidence": 13.0,
+        "tips": "Dry climate crop. Minimal water requirements. Avoid heavy clay soils."
+      },
+      {
+        "crop": "Banana",
+        "confidence": 3.0,
+        "tips": "Heavy water feeder. Apply high potassium complexes regularly."
+      },
+      {
+        "crop": "Rice",
+        "confidence": 2.0,
+        "tips": "Maintain 2-5 inches of standing water in the field. Apply nitrogen in splits."
+      },
+      {
+        "crop": "Papaya",
+        "confidence": 1.0,
+        "tips": "Ensure balanced irrigation and organic crop rotations."
+      }
+    ],
+    "created_at": "2026-07-03T07:43:45.730321",
+    "_id": "6a4768313e308b998d5836b0"
+  }
+]

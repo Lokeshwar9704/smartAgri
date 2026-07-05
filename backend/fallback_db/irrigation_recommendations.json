@@ -1,0 +1,101 @@
+[
+  {
+    "user_id": "6a357e7f49298a20abe3d251",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-19T17:38:08.429789",
+    "_id": "6a357e8049298a20abe3d255"
+  },
+  {
+    "user_id": "6a3582d0a35288201534519b",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-19T17:56:32.518575",
+    "_id": "6a3582d0a35288201534519f"
+  },
+  {
+    "user_id": "6a3583a4578d52634953cf5a",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-19T18:00:04.633035",
+    "_id": "6a3583a4578d52634953cf5e"
+  },
+  {
+    "user_id": "6a3630fed6ba41354f8b1b94",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-20T06:19:44.132360",
+    "_id": "6a363100d6ba41354f8b1b98"
+  },
+  {
+    "user_id": "6a3632910fc06576b64d2068",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-20T06:26:26.093865",
+    "_id": "6a3632920fc06576b64d206c"
+  },
+  {
+    "user_id": "6a36425ce76d9ce70fff6df4",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-20T07:33:48.876278",
+    "_id": "6a36425ce76d9ce70fff6df8"
+  },
+  {
+    "user_id": "6a36432db0b1e863419c7232",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-20T07:37:17.816406",
+    "_id": "6a36432db0b1e863419c7236"
+  },
+  {
+    "user_id": "6a38f679d945b6d25965f507",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-06-22T08:46:49.517323",
+    "_id": "6a38f679d945b6d25965f50b"
+  },
+  {
+    "user_id": "6a4768313e308b998d5836ae",
+    "soil_moisture": 32.0,
+    "rain_probability": 15.0,
+    "crop_type": "Rice",
+    "irrigation_required": true,
+    "water_quantity_liters": 11050,
+    "schedule": "Critical soil dryness detected. Run immediate drip cycle.",
+    "created_at": "2026-07-03T07:43:45.750166",
+    "_id": "6a4768313e308b998d5836b2"
+  }
+]

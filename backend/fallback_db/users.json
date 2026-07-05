@@ -1,0 +1,130 @@
+[
+  {
+    "username": "farmer_1781890687",
+    "email": "farmer_1781890687@farmlink.com",
+    "password_hash": "$2b$12$z8e9KLi5vtKZGGv.2TaC4.vEtLKv.sKyBwVVTMzbgkHSlKcRa0oDq",
+    "role": "farmer",
+    "created_at": "2026-06-19T17:38:07.794466",
+    "_id": "6a357e7f49298a20abe3d251"
+  },
+  {
+    "username": "Lokesh",
+    "email": "lokeshreddy8843@gmail.com",
+    "password_hash": "$2b$12$sAz0vLCBH43Ihpv135N1uuiYM.EbCrMrKRW35iJMyiNVgxIQgPKaa",
+    "role": "farmer",
+    "created_at": "2026-06-19T17:42:34.266511",
+    "_id": "6a357f8a6765057d30afa3af"
+  },
+  {
+    "username": "Lokeshwar",
+    "email": "lokeshwar9704@gmail.com",
+    "password_hash": "$2b$12$SsJURb5/Aw46hRGKgm//FOYCq3FtKUa0asy2K7r76fzXoExfA4Q0O",
+    "role": "farmer",
+    "created_at": "2026-06-19T17:45:30.604749",
+    "_id": "6a35803a6765057d30afa3b0"
+  },
+  {
+    "username": "ihkhui",
+    "email": "kcnksbvks@gmail.com",
+    "password_hash": "$2b$12$DlvunOBH.d/AKsRZhPiQLOuDDb0uUIlNU8ncdHWdKru4P42S2ifDm",
+    "role": "admin",
+    "created_at": "2026-06-19T17:47:27.985058",
+    "_id": "6a3580af6765057d30afa3b1"
+  },
+  {
+    "username": "farmer_1781891791",
+    "email": "farmer_1781891791@farmlink.com",
+    "password_hash": "$2b$12$FjQoSJ3Viu9kuiYjCOzdueNgljfey0gM6A0aCl9d3fgu145uvuUbC",
+    "role": "farmer",
+    "created_at": "2026-06-19T17:56:32.073727",
+    "_id": "6a3582d0a35288201534519b"
+  },
+  {
+    "username": "farmer_1781892003",
+    "email": "farmer_1781892003@farmlink.com",
+    "password_hash": "$2b$12$9Kj8uG7YrcIm7mcXGoTrauhzOzTEgoQzdPjRhLgYQZcL7OgcJKWCe",
+    "role": "farmer",
+    "created_at": "2026-06-19T18:00:04.251328",
+    "_id": "6a3583a4578d52634953cf5a"
+  },
+  {
+    "username": "farmer_1781936382",
+    "email": "farmer_1781936382@farmlink.com",
+    "password_hash": "$2b$12$nPe7R66SBIFaIiKXMTsc.OZJeIhdz57AMmjND6bmloTtXHCdBMzoe",
+    "role": "farmer",
+    "created_at": "2026-06-20T06:19:42.793199",
+    "_id": "6a3630fed6ba41354f8b1b94"
+  },
+  {
+    "username": "farmer_1781936785",
+    "email": "farmer_1781936785@farmlink.com",
+    "password_hash": "$2b$12$n5kKgISa0YyxihHlFs7tAuRTA.URgK9X9z.r9KxDnNCa4yNyk/r3C",
+    "role": "farmer",
+    "created_at": "2026-06-20T06:26:25.672632",
+    "_id": "6a3632910fc06576b64d2068"
+  },
+  {
+    "username": "test_farmer_antigravity",
+    "email": "test_farmer_antigravity@example.com",
+    "password_hash": "$2b$12$NcB71P12CPeGQUdtJkkde../iivu0Cl7HRpFMwJSpQNZuy/YAFZpi",
+    "role": "farmer",
+    "created_at": "2026-06-20T06:32:16.425480",
+    "_id": "6a3633f04e69ccb8e11bcada"
+  },
+  {
+    "username": "farmer_1781940828",
+    "email": "farmer_1781940828@farmlink.com",
+    "password_hash": "$2b$12$/5UckbdhF2Tsi0VuXj5T7uQ1sZ/qx/Do98OKh0IbJBdYSSpQ1YCju",
+    "role": "farmer",
+    "created_at": "2026-06-20T07:33:48.404608",
+    "_id": "6a36425ce76d9ce70fff6df4"
+  },
+  {
+    "username": "farmer_1781941036",
+    "email": "farmer_1781941036@farmlink.com",
+    "password_hash": "$2b$12$LMXJQpuz.yhOfrj1RPzU7eQaqIAn39Z3SYkMtxo.2m42v//U.fF8i",
+    "role": "farmer",
+    "created_at": "2026-06-20T07:37:17.305008",
+    "_id": "6a36432db0b1e863419c7232"
+  },
+  {
+    "username": "lokesh234",
+    "email": "lokeshreddy@gmail.com",
+    "password_hash": "$2b$12$QjFuCSht4drLs6G0DAgQ5OyVCPHmn1vIsncVQMrD2QNIBYLtxKw7.",
+    "role": "farmer",
+    "created_at": "2026-06-20T07:45:11.150042",
+    "_id": "6a3645077600326ffaaf61fe"
+  },
+  {
+    "username": "farmer_1782118008",
+    "email": "farmer_1782118008@farmlink.com",
+    "password_hash": "$2b$12$I4q4eS22yvfSbqETgCCdNuysAk2AHC1PuJBEArmsPXE/OxB8TE2oS",
+    "role": "farmer",
+    "created_at": "2026-06-22T08:46:49.156618",
+    "_id": "6a38f679d945b6d25965f507"
+  },
+  {
+    "username": "farmer_test",
+    "email": "farmer_test@farmlink.com",
+    "password_hash": "$2b$12$oyxZhzmkZ0zm2Pbrfd4IXuGVFVg91i9v541oqn8vNsjhCkTLFlRJe",
+    "role": "farmer",
+    "created_at": "2026-06-22T08:54:56.005875",
+    "_id": "6a38f8608419bf5b768b9c68"
+  },
+  {
+    "username": "farmer_1783064624",
+    "email": "farmer_1783064624@farmlink.com",
+    "password_hash": "$2b$12$VR2EdvCl8f7cCF8dpZj.sexorzM6073enDjwIV69l4nzgA85h1TCu",
+    "role": "farmer",
+    "created_at": "2026-07-03T07:43:45.077363",
+    "_id": "6a4768313e308b998d5836ae"
+  },
+  {
+    "username": "Lokesh1",
+    "email": "Lokesh@gmail.com",
+    "password_hash": "$2b$12$2VmdsfNBkrf5rDtkrO25EuFyvEs0WStCvrqf0UVYtjnqEHz.5FjZy",
+    "role": "farmer",
+    "created_at": "2026-07-03T08:14:11.776870",
+    "_id": "6a476f5367e1a83a3d4dea86"
+  }
+]
